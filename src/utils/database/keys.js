@@ -16,6 +16,10 @@ export function getTicketCounterKey(guildId) {
     return `guild:${guildId}:ticket:counter`;
 }
 
+export function getDownloadKey(guildId) {
+    return `guild:${guildId}:download`;
+}
+
 export function getInviteTrackingKey(guildId) {
     return `guild:${guildId}:invites`;
 }
